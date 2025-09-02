@@ -5,14 +5,7 @@
   --color-primary: #2563eb;
   --color-secondary: #10b981;
   --color-accent: #f59e0b;
-
-  /* Dark mode colors */
-  .dark {
-    --color-base: #111827;
-    --color-primary: #3b82f6;
-    --color-secondary: #34d399;
-    --color-accent: #fbbf24;
-  }
+  --color-dark: #151515;
   /* font size themes */
   --text-x-small-size: 12px;
   --text-small-size: 15px;
@@ -21,8 +14,8 @@
   --text-large-size: 35px;
   --text-x-large-size: 45px;
   /* Font family themes */
-  --font-f-family-1: "Roboto", sans-serif;
-  --font-f-family-2: "Open Sans", sans-serif;
+  --font-f-family-1: "Inter", sans-serif;
+  --font-f-family-2: "Roboto", sans-serif;
   /* Spacing themes */
   --spacing-x-small: 5px;
   --spacing-small: 10px;
