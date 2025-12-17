@@ -6,11 +6,6 @@ const Home = () => {
   const [fact, setFact] = useState(getRandomFact());
   const [factIndex, setFactIndex] = useState(getRandomIndex());
 
-  // function to handle generating of random facts
-  const handleNewFact = () =>{
-    setFact(getRandomFact())
-    setFactIndex(getRandomIndex())
-  }
 
   return (
     <div className='w-full p-3 pt-5'>
