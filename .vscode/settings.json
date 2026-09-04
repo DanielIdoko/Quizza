@@ -1,0 +1,56 @@
+{
+  // ===== FILE WATCHING & INDEXING (CPU & Memory Saver) =====
+  "files.watcherExclude": {
+    "**/.git/objects": true,
+    "**/.git/subtree-cache": true,
+    "**/node_modules/*": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.vscode": true,
+    "**/coverage": true,
+    "**/__generated__": true,
+    "**/tmp": true,
+    "**/.cache": true
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/build": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.next": true,
+    "**/coverage": true
+  },
+
+  // ===== TYPESCRIPT OPTIMIZATIONS =====
+  "typescript.tsserver.log": "off",
+  "typescript.disableAutomaticTypeAcquisition": true,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": false,
+
+  // ===== UI & RENDERING LIGHTWEIGHT MODE =====
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": false,
+  "editor.codeLens": false,
+  "workbench.list.smoothScrolling": false,
+
+  // ===== EFFICIENT GIT INTEGRATION =====
+  "git.autorefresh": false,
+  "git.autofetch": false,
+  "git.decorations.enabled": false,
+
+  // ===== SMART AUTO-SAVE & FORMAT =====
+  "files.autoSave": "off",
+  "files.autoSaveDelay": 1000,
+  "editor.formatOnSave": true,
+  "editor.formatOnType": false,
+  "editor.formatOnPaste": false,
+
+  // ===== LARGE FILE HANDLING =====
+  "files.maxMemoryForLargeFilesMB": 4096
+}   
